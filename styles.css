@@ -195,6 +195,29 @@ a{text-decoration:none;color:inherit;}
   margin-bottom:1.25rem;
   color:var(--gray-600);
   line-height:1.8;
+  
+}
+
+/* ================= SECTION BACKGROUNDS ================= */
+
+#about{
+  background:#FFFFFF;
+}
+
+#services{
+  background:#EAF3FB;
+}
+
+#why-us{
+  background:#FFFFFF;
+}
+
+#gallery{
+  background:#EAF3FB;
+}
+
+#contact{
+  background:#FFFFFF;
 }
 /* ================= ABOUT FLOAT IMAGE ================= */
 
@@ -317,8 +340,6 @@ a{text-decoration:none;color:inherit;}
      cursor: pointer;
 }
 
-
-
 .portfolio-card:hover {
     transform: translateY(-6px);
      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
@@ -366,7 +387,15 @@ a{text-decoration:none;color:inherit;}
   padding:2rem 0;
   font-size:.9rem;
 }
+.footer a{
+  color:#ffffff;
+  text-decoration:none;
+  font-weight:600;
+}
 
+.footer a:hover{
+  text-decoration:underline;
+}
 /* ================= MOBILE ================= */
 
 
